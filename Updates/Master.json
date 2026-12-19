@@ -2,8 +2,8 @@
   "Schema": 1,
   "Channel": "Master",
   "FormalRelease": true,
-  "Version": "V16.2",
-  "Package": "RO_Survivors_V16.2_Universal_Update.zip",
-  "Bytes": 3282424,
-  "Sha256": "F1AB88912C2F5D142A98185E7BD920FEF4816F7EAB55CDEAC2B3258E48A064D9"
+  "Version": "V16.3",
+  "Package": "RO_Survivors_V16.3_Universal_Update.zip",
+  "Bytes": 3284238,
+  "Sha256": "3EB0A6871D83CCBD68CF0F7010999454694F1178650E24224BB7F27315878FC9"
 }
