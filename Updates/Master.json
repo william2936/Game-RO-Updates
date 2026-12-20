@@ -1,1 +1,9 @@
-{"Schema":1,"Channel":"Master","FormalRelease":true,"Version":"V17.5","Package":"RO_Survivors_V17.5_Universal_Update.zip","Bytes":3351527,"Sha256":"441EA362E37E1D5B096BD70C6E071284AAC036E995CB8C2FE2BC92DEDC41101B"}
+{
+  "Schema": 1,
+  "Channel": "Master",
+  "FormalRelease": true,
+  "Version": "V17.6",
+  "Package": "RO_Survivors_V17.6_Universal_Update.zip",
+  "Bytes": 3313607,
+  "Sha256": "15336B0B420475B15E6180473F9756668EA623316167AF10B643A31E0D45CB52"
+}
